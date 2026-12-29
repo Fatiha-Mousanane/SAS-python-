@@ -6,8 +6,8 @@ total = prix * quantité
 mantantremise = total * remise/100
 a_payer = (total - mantantremise)
 print("article :" , article)
-print("prix :" , prix)
+print(f"prix : {prix:.2f}  prix")
 print("quantité :" , quantité)
-print("Remise en % : " , mantantremise ,"DH")
+print(f"Remise en % : {mantantremise:.2f} DH" )
 print(f"total :{total:.2f} DH" )
 print(f"A payer :{a_payer:.2f} DH")
