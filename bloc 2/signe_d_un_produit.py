@@ -7,3 +7,4 @@ elif produit <0 :
   print("produit négatif")
 else :
   print("produit null")
+
