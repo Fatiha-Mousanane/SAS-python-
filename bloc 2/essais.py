@@ -1,4 +1,4 @@
-"""age = int(input("entrez votre age :"))
+age = int(input("entrez votre age :"))
 if age >= 18 :
     print("majeur")
 else :
@@ -11,7 +11,24 @@ if note >= 14 :
 elif note >= 10 :
     print("passable")
 else :
-    print("non admis")"""
+    print("non admis")
 note = 13 
 print(note >= 0 and note <= 20)
 print(note < 0 or note > 20)
+nombre = int(input("entrer un nombre:"))
+if nombre % 2 == 0 :
+    print("pair")
+else :
+    print("impair") 
+note = int(input("entrez votre note:"))
+if note >= 10 :
+    print("passable")
+else :
+    print("non admis")
+note = int(input("entrez votre note :"))
+if note >= 0 and note <= 20 :
+    print("true")
+else :
+    print("false")
+
+
